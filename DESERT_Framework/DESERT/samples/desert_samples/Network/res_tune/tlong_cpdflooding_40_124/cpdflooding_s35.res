@@ -1,0 +1,1 @@
+RESULT sent=1344 recv=1009 relays=4587 tx=0 qmean=0.0 qfull=0.0 delay=59.084592354806738
